@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Redis binaries
+*.exe
+*.dll
+*.pdb
+*.conf
+*.docx
+dump.rdb
+*.rdb
+
+
+
+# Environment variables
+.env
+
+# System files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+.conf
+.docx
